@@ -1,0 +1,6 @@
+{
+  "name": "Sónica",
+  "description": "Reproductor de música moderno con audio de estudio integrado, importación local sin permisos amplios, ecualizador real, cola de reproducción y temporizador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
